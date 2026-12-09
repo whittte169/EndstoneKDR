@@ -2,6 +2,9 @@
 
 A lightweight Kill/Death Ratio (KDR) plugin for Minecraft Bedrock Edition servers running [Endstone](https://github.com/EndstoneMC/endstone).
 
+## Fixed
+- When player had killed by another player, kill point will give to the him, but not for killer.
+
 ## Features
 
 - Automatic player registration on join.

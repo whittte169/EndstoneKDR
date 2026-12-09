@@ -145,5 +145,5 @@ class KDR(Plugin):
     def on_death(self, event: PlayerDeathEvent) -> None:
         if event.damage_source.actor is not None:
             if isinstance(event.damage_source.damaging_actor, Player):
-                self.api.add_player_kills(event.actor.name, 1)
+                self.api.add_player_kills(event.damage_source.damaging_actor.name, 1)
         self.api.add_player_deaths(event.player.name, 1)
